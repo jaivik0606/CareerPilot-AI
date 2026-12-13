@@ -1,0 +1,17 @@
+{
+  "name": "CareerPilot AI \u2014 Free Career Workspace",
+  "short_name": "CareerPilot",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f6f3",
+  "theme_color": "#101a25",
+  "description": "Local-first career workspace",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
