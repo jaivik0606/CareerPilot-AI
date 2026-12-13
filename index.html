@@ -5,16 +5,32 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101a25">
 <meta name="description" content="A private, local-first career workspace for job search, referrals, email drafting and interview practice.">
+
 <link rel="manifest" href="./manifest.webmanifest">
-<link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./styles.css">
+
 <title>CareerPilot AI — Free Career Workspace</title>
 </head>
 <body>
+
 <div class="shell">
+
   <aside class="sidebar">
-    <a class="brand" href="#"><span class="brand-mark">C</span><span>CareerPilot <small>FREE WORKSPACE</small></span></a>
-    <div class="profile"><div class="avatar">CP</div><div><strong id="profileName">Your workspace</strong><small>Saved on this device</small></div></div>
+
+    <a class="brand" href="#">
+      <span class="brand-mark">C</span>
+      <span>CareerPilot <small>FREE WORKSPACE</small></span>
+    </a>
+
+    <div class="profile">
+      <div class="avatar">CP</div>
+      <div>
+        <strong id="profileName">Your workspace</strong>
+        <small>Saved on this device</small>
+      </div>
+    </div>
+
     <nav id="nav">
       <button class="nav-item active" data-page="home">◫ <span>Overview</span></button>
       <button class="nav-item" data-page="jobs">⌕ <span>Find jobs</span></button>
@@ -25,15 +41,37 @@
       <button class="nav-item" data-page="interview">◉ <span>Interview copilot</span></button>
       <button class="nav-item" data-page="settings">⚙ <span>Free setup</span></button>
     </nav>
-    <div class="sidebar-foot"><span class="dot"></span> Local-first · No subscription</div>
+
+    <div class="sidebar-foot">
+      <span class="dot"></span> Local-first · No subscription
+    </div>
+
   </aside>
+
   <main class="main">
-    <header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div><span class="eyebrow">CAREER OPERATING SYSTEM</span><h1 id="pageTitle">Your next move starts here.</h1></div><button id="installBtn" class="button secondary" hidden>Install app</button></header>
+
+    <header class="topbar">
+      <button class="mobile-menu" id="mobileMenu">☰</button>
+      <div>
+        <span class="eyebrow">CAREER OPERATING SYSTEM</span>
+        <h1 id="pageTitle">Your next move starts here.</h1>
+      </div>
+      <button id="installBtn" class="button secondary" hidden>Install app</button>
+    </header>
+
     <div id="content" class="content"></div>
-    <footer>CareerPilot AI · Your data stays in this browser unless you choose to connect an external service.</footer>
+
+    <footer>
+      CareerPilot AI · Your data stays in this browser unless you choose to connect an external service.
+    </footer>
+
   </main>
+
 </div>
+
 <div id="toast" class="toast" role="status"></div>
+
 <script src="./app.js"></script>
+
 </body>
 </html>
